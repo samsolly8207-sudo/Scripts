@@ -1,12 +1,3 @@
-📁 Project Structure
-data/
-├── raw/          # Original compressed files (.zip / .rar)
-├── extracted/    # Extracted CSV files
-├── processed/    # Final cleaned dataset
-
-models/           # Trained ML models (.pkl files)
-src/              # Source code (data processing, feature engineering)
-
 
 1️⃣ Add Dataset
 Place all compressed (rar or zip) dataset files into:
